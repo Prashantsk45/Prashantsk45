@@ -18,9 +18,9 @@
   
   <!-- Current Streak -->
   <g transform="translate(247.5, 97.5)">
-    <text y="-10" class="number">91</text>
+    <text y="-10" class="number">0</text>
     <text y="15" class="label">Current Streak</text>
-    <text y="35" class="range">Jan 01, 2027</text>
+    <text y="35" class="range">Jan 02, 2027</text>
   </g>
   
   <line x1="330" y1="40" x2="330" y2="150" stroke="#1f2335" stroke-width="1"/>
